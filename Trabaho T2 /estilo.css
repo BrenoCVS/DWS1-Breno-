@@ -1,0 +1,39 @@
+:root {
+  --marinho: #1b1a3a;
+  --roxo: #6b3fd4;
+  --roxo-escuro: #5630b0;
+  --ambar: #ffb547;
+  --fundo: #f3f4f8;
+}
+body { font-family: "DM Sans", system-ui, sans-serif; background: var(--fundo); color: #22223b; }
+h1, h2, .titulo, .subtitulo { font-family: "Sora", system-ui, sans-serif; }
+
+.lateral { background: var(--marinho); color: #fff; }
+.lateral .destaque { color: var(--ambar); }
+.titulo { font-size: 1.4rem; font-weight: 700; line-height: 1.2; }
+@media (min-width: 768px) { .lateral { position: sticky; top: 0; height: 100vh; } }
+
+.subtitulo { font-size: 1.05rem; font-weight: 700; }
+
+.faixa-form {
+  background: #fff;
+  border-left: 6px solid var(--roxo);
+  border-radius: .5rem;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(27,26,58,.12);
+}
+
+.btn-roxo { background: var(--roxo); color: #fff; border: 0; }
+.btn-roxo:hover, .btn-roxo:focus { background: var(--roxo-escuro); color: #fff; }
+.btn-roxo:disabled { background: var(--roxo); color: #fff; opacity: .6; }
+
+.contador {
+  display: inline-block; min-width: 1.8rem; padding: .05rem .5rem;
+  background: var(--ambar); color: var(--marinho);
+  border-radius: .25rem; font-size: .85rem; text-align: center; margin-left: .35rem;
+}
+
+.tabela-caixa { background: #fff; border-radius: .5rem; box-shadow: 0 1px 3px rgba(27,26,58,.12); }
+.tabela-caixa thead th { background: var(--marinho); color: #fff; font-weight: 500; font-size: .85rem; border: 0; }
+.tabela-caixa thead th:first-child { border-top-left-radius: .5rem; }
+.tabela-caixa thead th:last-child { border-top-right-radius: .5rem; }

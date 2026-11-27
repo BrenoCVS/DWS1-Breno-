@@ -1,0 +1,16 @@
+Trabalho T2 - Ajax com JSON
+
+Nome completo: Breno Cauã Vialle da Silva
+Prontuário: VP3032043
+
+Ferramenta usada: jQuery
+
+Arquivo a ser aberto primeiro: index.html
+
+Arquivos do projeto:
+- index.html : página (formulário, tabela e botões)
+- script.js  : código JavaScript (jQuery $.ajax, JSON, listagem, inserção e exclusão)
+- estilo.css : CSS próprio (cores, barra lateral e tabela) além do Bootstrap
+
+Observações:
+- Durante a gravação o botão Gravar fica desabilitado, para evitar envios repetidos.
